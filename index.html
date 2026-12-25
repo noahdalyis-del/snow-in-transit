@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Snow in Transit</title>
+<meta name="claude:search" content="A travel blog in the style of a classic WordPress site about flying with snow from the northern to the southern United States at Christmas. Visitors read guides on carry-on, checked bags, dry ice, choosing snow and arrival, search posts, use a melt estimator and leave a comment. White and winter blue with a dark red suitcase illustration.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a2b);--ink:light-dark(#17202e,#e9eff7);--soft:light-dark(#4b586b,#aebbd0);--line:light-dark(#cfd8e4,#2e405c);--red:light-dark(#96202d,#ff9aa2);--panel:light-dark(#e4edf8,#1a2a43);--blue:#23436f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,nav,button,input,select,label,.meta,.ui{font-family:"Libre Franklin",Arial,sans-serif}
+h1,h2,h3{line-height:1.12;margin:0 0 12px;text-wrap:balance}h2{font-size:clamp(26px,4vw,36px);font-weight:800}h3{font-size:20px;margin-top:30px}
+a{color:var(--red)}p{margin:0 0 16px}li{margin-bottom:8px}[hidden]{display:none!important}
+.w{max-width:1140px;margin:auto;padding-inline:max(5vw,16px)}.meta{font-size:14px;color:var(--soft);margin-bottom:12px}
+button,input,select,textarea{font-size:16px;min-height:44px;border-radius:4px;border:1px solid var(--soft);background:var(--bg);color:var(--ink);padding:9px 12px;width:100%}
+button{background:#96202d;color:#fff;border:0;font-weight:600;width:auto;padding-inline:20px;cursor:pointer}
+:focus-visible{outline:3px solid #e0a51f;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding-block:14px}
+.top>a{font:800 24px "Libre Franklin",Arial,sans-serif;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 20px;font-size:15px;font-weight:600}nav a{color:var(--ink);text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{background:var(--blue);color:#fff}.hero svg{display:block;width:100%;height:clamp(230px,40vw,430px)}
+.hero .w{padding-block:26px 34px}.hero h1{font-size:clamp(32px,5.4vw,50px);line-height:1.05;font-weight:800;max-width:19ch}.hero p{max-width:58ch;margin:0 0 18px}
+.hero a{display:inline-block;background:#fff;color:#7d1824;font:600 16px "Libre Franklin",Arial,sans-serif;padding:12px 20px;border-radius:4px;text-decoration:none}
+</style>
+<header class="w top"><a href="#home">Snow in Transit</a><nav aria-label="Main"><a href="#home">Home</a><a href="#carry-on">Carry-on</a><a href="#checked-bag">Checked bag</a><a href="#estimator">Melt estimator</a><a href="#about">About</a></nav></header>
+<section class="hero" id="hero">
+<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An open red suitcase packed with snow at an airport window, with a plane on a snowy runway outside">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6d93c4"/><stop offset="1" stop-color="#d3e2f2"/></linearGradient></defs>
+<rect width="1200" height="430" fill="url(#s)"/>
+<path d="M0 235Q180 190 380 225T780 205T1200 228V340H0Z" fill="#b5cae2"/><path d="M0 262Q300 236 620 256T1200 250V350H0Z" fill="#f5f9fd"/>
+<g transform="translate(770 168)"><path d="M0 46Q8 24 44 22H232L262-16H284L276 34Q270 58 236 60H30Q4 60 0 46Z" fill="#fff"/><path d="M4 50Q100 58 274 44Q264 60 236 60H30Q8 60 4 50Z" fill="#c3d2e4"/><path d="M118 46H166L214 78H190Z" fill="#8fa6c2"/><path d="M262-16H284L279 14H238Z" fill="#96202d"/><path d="M12 34H34V42H8Z" fill="#23436f"/><g fill="#23436f"><circle cx="66" cy="34" r="3.5"/><circle cx="84" cy="34" r="3.5"/><circle cx="102" cy="34" r="3.5"/><circle cx="120" cy="34" r="3.5"/><circle cx="138" cy="34" r="3.5"/><circle cx="156" cy="34" r="3.5"/><circle cx="174" cy="34" r="3.5"/><circle cx="192" cy="34" r="3.5"/></g><path d="M50 60V80M176 62V80" stroke="#455a75" stroke-width="4"/><circle cx="50" cy="82" r="7" fill="#1c2c44"/><circle cx="176" cy="82" r="7" fill="#1c2c44"/></g>
+<g id="fl" fill="#fff"></g>
+<g fill="#1a3050"><rect x="292" width="13" height="350"/><rect x="722" width="13" height="350"/><rect x="1142" width="13" height="350"/></g>
+<rect y="340" width="1200" height="90" fill="#1a3050"/><rect y="340" width="1200" height="9" fill="#4a6d9c"/>
+<ellipse cx="600" cy="408" rx="235" ry="13" fill="#0f1f36"/>
+<path d="M404 92Q404 72 424 72H776Q796 72 796 92V262H404Z" fill="#7d1824"/><path d="M420 104Q420 88 436 88H764Q780 88 780 104V262H420Z" fill="#e6cfae"/><path d="M420 180H780V262H420Z" fill="#d4b68e"/><path d="M470 88V262M730 88V262" stroke="#7a5230" stroke-width="9"/>
+<path d="M398 285Q402 238 452 236Q474 196 530 212Q572 172 630 200Q684 184 712 222Q776 218 802 285Z" fill="#fff"/><path d="M398 285Q440 262 500 272T640 262T802 285Z" fill="#cfdff0"/><path d="M560 214Q600 196 640 214" fill="none" stroke="#dbe7f4" stroke-width="5" stroke-linecap="round"/>
+<path d="M390 270H810V382Q810 402 790 402H410Q390 402 390 382Z" fill="#a92735"/><path d="M390 352H810V382Q810 402 790 402H410Q390 402 390 382Z" fill="#7d1824"/><rect x="390" y="270" width="420" height="9" fill="#cf4a56"/>
+<path d="M555 312Q555 296 571 296H629Q645 296 645 312" fill="none" stroke="#3a1015" stroke-width="10"/><g fill="#e9c15a"><rect x="455" y="264" width="32" height="28" rx="4"/><rect x="713" y="264" width="32" height="28" rx="4"/></g>
+<path d="M645 312L676 324" stroke="#e9c15a" stroke-width="3"/><g transform="rotate(8 712 340)"><rect x="668" y="318" width="98" height="46" rx="5" fill="#fff"/><text x="717" y="348" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="800" font-size="19" fill="#17202e">JFK–ATL</text></g>
+</svg>
+<div class="w"><h1>How to pack snow for a Christmas flight south</h1><p>Snow can travel by air. It needs the right container, the right density and a realistic view of time. These guides cover both carry-on and checked baggage.</p><a href="#carry-on">Start with the carry-on guide</a></div></section>
+<style>
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:56px;padding-block:44px}
+.post{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}.post h2{font-size:27px;margin-bottom:6px}.post h2 a{color:var(--ink);text-decoration:none}.post h2 a:hover{text-decoration:underline}.post p{max-width:66ch;margin-bottom:8px}
+aside h3{margin:0 0 10px;font-size:18px}aside section{margin-bottom:34px}aside ul{list-style:none;padding:0;margin:0}aside li{margin:0;border-bottom:1px solid var(--line)}aside li a{display:block;padding:10px 0;line-height:1.35}
+article>*{max-width:68ch}article h2{font-size:clamp(30px,5vw,42px)}
+.key{background:var(--panel);padding:20px 22px;border-radius:4px;margin:22px 0}.key p:last-child,.key ul{margin-bottom:0}.key h3{margin-top:0}.key ul{padding-left:20px}
+.bar{margin:14px 0;font:600 15px "Libre Franklin",Arial,sans-serif}.bar span{display:flex;justify-content:space-between;gap:12px}.bar i{display:block;height:16px;background:#96202d;margin-top:5px}
+#estimator{background:var(--blue);color:#fff}#estimator .w{padding-block:48px;display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}#estimator label{display:block;font-weight:600;font-size:15px;margin:0 0 16px}#estimator select,#estimator input{margin-top:6px}#estimator input{padding:0;accent-color:#fff}
+#pct{font:800 clamp(56px,10vw,88px)/1 "Libre Franklin",Arial,sans-serif}.tank{height:26px;background:#5f8fc6;border-radius:3px;overflow:hidden;margin:16px 0 6px}.tank i{display:block;height:100%;background:#fff}
+.com{border-top:1px solid var(--line);padding:16px 0}.com p{margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere}form label{display:block;font-weight:600;font-size:15px;margin-bottom:14px}form textarea{min-height:110px;font-family:inherit;font-weight:400}
+footer{border-top:1px solid var(--line);font-size:15px;color:var(--soft);padding-block:24px 40px}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr);gap:20px}#estimator .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="w grid"><main>
+<div id="home">
+<div class="post" data-c="Packing"><h2><a href="#carry-on">Packing snow in a carry-on</a></h2><div class="meta">December 25, 2026 · Packing</div><p>The carry-on is the better choice for most travelers. The snow stays with you, and you can monitor it. The security checkpoint is the main obstacle.</p><a href="#carry-on">Continue reading</a></div>
+<div class="post" data-c="Packing"><h2><a href="#checked-bag">Packing snow in a checked bag</a></h2><div class="meta">December 23, 2026 · Packing</div><p>Checked baggage allows more snow. Weight becomes the limiting factor well before space does, and containment matters more than insulation.</p><a href="#checked-bag">Continue reading</a></div>
+<div class="post" data-c="Regulations"><h2><a href="#dry-ice">Using dry ice to protect your snow</a></h2><div class="meta">December 21, 2026 · Regulations</div><p>Dry ice is the most effective cooling available to passengers. It is also a regulated material, with a weight limit and an approval step.</p><a href="#dry-ice">Continue reading</a></div>
+<div class="post" data-c="Preparation"><h2><a href="#choosing-snow">Choosing snow that travels well</a></h2><div class="meta">December 18, 2026 · Preparation</div><p>Fresh powder is attractive but is mostly air. Older, denser snow survives the journey in better condition.</p><a href="#choosing-snow">Continue reading</a></div>
+<div class="post" data-c="Preparation"><h2><a href="#arrival">After you land: the first hour</a></h2><div class="meta">December 16, 2026 · Preparation</div><p>Most snow is lost between the aircraft door and the destination freezer. Plan this part before you leave home.</p><a href="#arrival">Continue reading</a></div>
+<p id="none" hidden>No posts match your search. Try “dry ice” or “weight”.</p>
+</div>
+
+<article id="carry-on" hidden><h2>Packing snow in a carry-on</h2><div class="meta">December 25, 2026 · Packing</div>
+<p>A carry-on keeps your snow in the cabin, where you can check on it. The cabin is also warm, so preparation the night before decides the outcome.</p>
+<div class="key"><h3>What you will need</h3><ul><li>A soft-sided cooler that fits inside your carry-on or under the seat</li><li>Four one-quart freezer bags with a double seal</li><li>Two gel packs, frozen for a full 24 hours</li><li>One dry towel</li><li>A larger waterproof bag to hold everything</li></ul></div>
+<h3>The night before</h3><ol><li>Collect clean snow and press it firmly into the freezer bags. Remove as much air as you can.</li><li>Lay the bags flat in a freezer overnight at 0°F. The snow should become one hard block.</li><li>Freeze the empty cooler too, if it fits.</li></ol>
+<h3>The morning of travel</h3><ol><li>Place one gel pack on the bottom, then the snow, then the second gel pack.</li><li>Fill every gap with the towel. Empty space holds warm air.</li><li>Seal the cooler in the waterproof bag. Pack it last, at the top of your carry-on.</li></ol>
+<h3>At security</h3><p>TSA allows frozen items through the checkpoint if they are frozen solid when screened. Snow or gel packs that have turned slushy, or have liquid at the bottom, are treated as liquids and are limited to 3.4 ounces.</p><p>TSA’s guidance covers ice and does not address snow by name. Tell the officer what you are carrying before the bag enters the scanner. The officer makes the final decision.</p>
+<h3>On board</h3><p>Use the space under the seat and keep the cooler closed. Do not ask the crew to store it in the galley. Each opening lets in warm air, so check the snow once, at cruising altitude, and not again.</p></article>
+
+<article id="checked-bag" hidden><h2>Packing snow in a checked bag</h2><div class="meta">December 23, 2026 · Packing</div>
+<p>Checked snow is out of your control for several hours. Pack it on the assumption that some of it will melt and that the bag will be turned upside down.</p>
+<h3>Weight comes first</h3><p>Many U.S. airlines set a standard limit of 50 pounds per checked bag. Snow reaches it sooner than most people expect. This is the weight of 1.6 cubic feet, about the volume of one standard carry-on.</p>
+<div class="bar"><span>Fresh powder <b>about 10 lb</b></span><i style="width:20%"></i></div><div class="bar"><span>Settled snow <b>about 30 lb</b></span><i style="width:60%"></i></div><div class="bar"><span>Hard-packed snow <b>about 50 lb</b></span><i style="width:100%"></i></div>
+<h3>Packing steps</h3><ol><li>Use a hard-sided cooler or a hard-shell suitcase with an insulated liner.</li><li>Divide the snow into sealed bags of no more than five pounds. One failure should not cost you the whole supply.</li><li>Double-bag each portion, then line the case with a contractor bag.</li><li>Surround the snow with clothing you do not need dry on the first day.</li><li>Weigh the bag at home. Leave three pounds of margin.</li></ol>
+<div class="key"><h3>Plan for the water</h3><p>Ten pounds of snow becomes about 1.2 gallons of water. If your outer bag cannot hold that, choose a larger bag or bring less snow. Airlines may refuse a bag that leaks.</p></div>
+<h3>What not to pack nearby</h3><p>Keep electronics, documents, wrapped gifts and wool in a separate bag. Medication belongs in your carry-on in all cases.</p></article>
+
+<article id="dry-ice" hidden><h2>Using dry ice to protect your snow</h2><div class="meta">December 21, 2026 · Regulations</div>
+<p>Dry ice is about −109°F and leaves no liquid behind. For connections or total travel times over eight hours, it is the most dependable option.</p>
+<div class="key"><h3>The rules</h3><ul><li>No more than 5.5 pounds per passenger</li><li>Airline approval is required, so call before the day of travel</li><li>The container must be vented so gas can escape</li><li>Checked packages must be marked “Dry ice” or “Carbon dioxide, solid” with the net weight</li></ul></div>
+<h3>Handling</h3><p>Never place dry ice in an airtight container. It releases carbon dioxide gas, and a sealed container can burst. Wear insulated gloves, because it burns bare skin. Keep the car ventilated on the way to the airport, and keep it away from children and pets.</p>
+<h3>Placement</h3><p>Put the dry ice above the snow, since cold air sinks. Separate the two with cardboard. The FAA allowance is for packing perishables, so describe your snow accurately when you call and let the airline decide.</p></article>
+
+<article id="choosing-snow" hidden><h2>Choosing snow that travels well</h2><div class="meta">December 18, 2026 · Preparation</div>
+<p>The best travel snow is dense, clean and cold. Appearance is secondary, because all snow looks similar after a flight from New York to Atlanta.</p>
+<h3>Three types to consider</h3><ul><li><b>Fresh powder.</b> Light and easy to collect, but it is roughly 90 percent air. It collapses when handled.</li><li><b>Settled snow.</b> Two or three days old. It packs firmly and is the best general choice.</li><li><b>Wet snow.</b> It shapes well but is already near melting. Refreeze it overnight before travel.</li></ul>
+<h3>Where to collect</h3><p>Choose an open area away from roads, roofs, driveways and pets. Remove the top inch and take the clean layer beneath. Avoid plowed snow, which often contains salt and grit. Salt also lowers the melting point.</p>
+<h3>How much to bring</h3><ul><li>One six-inch snowball: about 2 pounds</li><li>One tabletop snowman, 12 inches tall: about 2.5 pounds</li></ul><p>Collect half as much again to allow for losses. Travel snow is for display and handling. Do not eat it.</p></article>
+
+<article id="arrival" hidden><h2>After you land: the first hour</h2><div class="meta">December 16, 2026 · Preparation</div>
+<p>Atlanta in late December often reaches the low 50s, well above freezing. Your snow has been losing ground since departure, and it now has to cross a parking lot.</p>
+<h3>Before you travel</h3><p>Ask your host to clear freezer space and confirm the dimensions. Do this in writing. A holiday freezer is usually full, and the conversation is harder to have at the door.</p>
+<h3>From the gate</h3><ol><li>Go directly to ground transportation. Do not stop for food.</li><li>Keep the cooler in the air-conditioned cabin of the car, not the trunk.</li><li>Move the snow to the freezer before greeting relatives. Explain afterward.</li></ol>
+<h3>Presentation</h3><p>Let the snow rest in the freezer for at least four hours. Serve it outdoors, in shade, on a chilled metal tray. Have everyone assembled before it leaves the freezer. A two-pound snowball will not wait for a group photograph to be organized.</p>
+<h3>If the snow did not survive</h3><p>Refreezing produces ice, not snow, and it is best to say so plainly. The water can be used on houseplants if the snow was free of salt.</p></article>
+
+<article id="about" hidden><h2>About this site</h2><p>Snow in Transit publishes practical guidance for people flying with snow from the northern United States to the southern United States, with a focus on the Christmas travel period.</p><p>We recommend confirming requirements with your airline before departure. Security officers have the final say at the checkpoint.</p><h3>Official sources</h3><ul><li><a href="https://www.tsa.gov/travel/security-screening/whatcanibring/items/ice">TSA: Ice</a></li><li><a href="https://www.tsa.gov/travel/security-screening/whatcanibring/items/dry-ice">TSA: Dry ice</a></li><li><a href="https://www.faa.gov/hazmat/packsafe/dry-ice">FAA PackSafe: Dry ice</a></li></ul></article>
+
+<section id="talk"><h3 id="ch">Comments</h3><div id="list"></div><form id="form"><label>Name<input id="who" maxlength="60" required></label><label>Comment<textarea id="msg" maxlength="1500" required></textarea></label><button>Post comment</button><p class="meta" style="margin-top:12px">Comments are saved in your browser and visible only to you.</p></form></section>
+</main>
+<aside><section><h3><label for="q">Search posts</label></h3><input id="q" type="search" placeholder="Dry ice, weight, freezer"></section>
+<section><h3>Recent posts</h3><ul><li><a href="#carry-on">Packing snow in a carry-on</a></li><li><a href="#checked-bag">Packing snow in a checked bag</a></li><li><a href="#dry-ice">Using dry ice to protect your snow</a></li><li><a href="#choosing-snow">Choosing snow that travels well</a></li><li><a href="#arrival">After you land: the first hour</a></li></ul></section>
+<section><h3><label for="cat">Categories</label></h3><select id="cat"><option value="">All categories</option><option>Packing</option><option>Regulations</option><option>Preparation</option></select></section></aside></div>
+
+<section id="estimator"><div class="w"><div><h2>Melt estimator</h2><p>Enter your travel plan to see how much snow should arrive.</p>
+<label>Where it travels<select id="where"><option value="22">Carry-on, in the cabin</option><option value="10">Checked, in the hold</option></select></label>
+<label>Container<select id="box"><option value="1.9">Freezer bag only</option><option value=".7" selected>Soft-sided cooler</option><option value=".25">Hard-sided cooler</option></select></label>
+<label>Snow packed: <span id="lbv"></span><input id="lb" type="range" min="1" max="45" value="5"></label>
+<label>Door-to-door time: <span id="hrv"></span><input id="hr" type="range" min="2" max="18" value="7"></label></div>
+<div aria-live="polite"><div id="pct"></div><p class="ui">of your snow arrives</p><div class="tank"><i id="fill"></i></div><p id="out"></p><p style="font-size:15px">An estimate based on typical heat gain and the energy needed to melt ice. It assumes the snow starts at 32°F with no gel packs or dry ice. Both improve the result.</p></div></div></section>
+<footer class="w">Snow in Transit · Guidance checked against TSA and FAA pages, December 2026</footer>
+<script>{
+const $=i=>document.getElementById(i),views=['carry-on','checked-bag','dry-ice','choosing-snow','arrival','about'];
+let cur='home',f='';for(let i=0;i<70;i++)f+=`<circle cx="${i*173%1200}" cy="${i*97%330}" r="${1.5+i%4}"/>`;$('fl').innerHTML=f;
+const key='snow-comments';let all={};try{all=JSON.parse(localStorage.getItem(key))||{}}catch{}
+const draw=()=>{const l=all[cur]||[];$('ch').textContent=l.length?`Comments (${l.length})`:'Leave a comment';$('list').replaceChildren(...l.map(c=>{const d=document.createElement('div'),b=document.createElement('b'),p=document.createElement('p');d.className='com';b.textContent=c.n+' · '+c.d;b.className='meta';p.textContent=c.t;d.append(b,p);return d}))};
+const route=first=>{const h=location.hash.slice(1);if(h==='estimator'){$('estimator').scrollIntoView();return}
+cur=views.includes(h)?h:'home';$('home').hidden=cur!=='home';$('hero').hidden=cur!=='home';views.forEach(v=>$(v).hidden=v!==cur);$('talk').hidden=cur==='home'||cur==='about';draw();if(first!==true)scrollTo(0,0)};
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{if(e.target.closest('a[href="#estimator"]')&&location.hash==='#estimator')$('estimator').scrollIntoView()});
+const filt=()=>{const q=$('q').value.trim().toLowerCase(),c=$('cat').value;let n=0;document.querySelectorAll('.post').forEach(p=>{const id=p.querySelector('a').hash.slice(1),ok=(!c||p.dataset.c===c)&&(!q||(p.textContent+$(id).textContent).toLowerCase().includes(q));p.hidden=!ok;n+=ok});$('none').hidden=n>0};
+const go=()=>{filt();if(cur!=='home')location.hash='home'};$('q').oninput=go;$('cat').onchange=go;
+$('form').onsubmit=e=>{e.preventDefault();const n=$('who').value.trim(),t=$('msg').value.trim();if(!n||!t)return;(all[cur]??=[]).push({n,t,d:new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})});try{localStorage.setItem(key,JSON.stringify(all))}catch{}$('form').reset();draw()};
+const calc=()=>{const lb=+$('lb').value,hr=+$('hr').value,melt=Math.min(lb,$('box').value*$('where').value*hr*3.6/334*2.205),left=lb-melt,p=Math.round(left/lb*100);
+$('lbv').textContent=lb+' lb';$('hrv').textContent=hr+' hours';$('pct').textContent=p+'%';$('fill').style.width=p+'%';
+$('out').textContent=`About ${left.toFixed(1)} lb of snow and ${(melt/8.34*16).toFixed(1)} cups of water. `+(p>=75?'This is a sound plan.':p>=40?'Acceptable. Pack extra to compensate.':p>0?'Use a better container or a shorter itinerary.':'We do not recommend this itinerary.')};
+['where','box','lb','hr'].forEach(i=>$(i).oninput=calc);calc();route(true);
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
